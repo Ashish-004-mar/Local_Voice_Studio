@@ -1,0 +1,50 @@
+# Python environments, caches, and packaging
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+
+# Frontend dependencies and build output
+node_modules/
+/frontend/dist/
+*.tsbuildinfo
+npm-debug.log*
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+
+# Installed models and runtime data
+/models/
+/storage/
+/backend/app/bin/ffmpeg.exe
+/scripts/bin/ffmpeg.exe
+*.db
+*.db-*
+*.db.bak*
+*.sqlite
+*.sqlite3
+*.onnx
+*.pth
+*.safetensors
+*.wav
+*.mp3
+
+# Local tooling and OS files
+/.system_generated/
+/.codex/
+/.agents/
+*.log
+.DS_Store
+Thumbs.db
